@@ -1,0 +1,1 @@
+Ripley, the only survivor of the Nostromo crew
